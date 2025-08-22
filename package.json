@@ -1,0 +1,27 @@
+{
+  "name": "youtube",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.1",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "ffmpeg": "^0.0.4",
+    "fs": "^0.0.1-security",
+    "nodemon": "^3.1.10",
+    "openai": "^5.11.0",
+    "youtube-transcript-plus": "^1.0.4",
+    "youtubei.js": "^15.0.1",
+    "ytdl-core": "^4.11.5",
+    "zod": "^3.25.76"
+  }
+}
